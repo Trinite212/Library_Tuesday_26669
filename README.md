@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Desk frontend
 
 A React and Vite frontend for student sign-in and registration, book browsing,
@@ -33,3 +34,6 @@ route names or request/response fields, update the corresponding service in
 The API base URL is read from `VITE_API_BASE_URL` in
 `src/services/apiClient.js`. The frontend has not been connected to or tested
 against a backend.
+=======
+# Library_Tuesday_26669
+>>>>>>> 7cc0659e789356bd5de05774e1999fab4b4513d1
